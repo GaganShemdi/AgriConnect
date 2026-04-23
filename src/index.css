@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global typography (Noto Sans covers Latin + major Indian scripts) */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans', 'Noto Sans Devanagari', 'Noto Sans Kannada', 'Noto Sans Telugu',
+    'Noto Sans Tamil', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+  background-color: #d8f3dc;
+  color: #1b4332;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Disable number input spinners (cleaner mobile UI) */
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+/* Leaflet controls — lift above bottom nav */
+.leaflet-bottom {
+  bottom: 10px !important;
+}
